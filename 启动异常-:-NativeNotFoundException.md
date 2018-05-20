@@ -1,5 +1,4 @@
 ## 用户帮助
-***
 **异常流程：**
 **解析版本 -> 尝试解压naive包中dll ->无法找到native包 -> 抛出该异常**
 
@@ -15,7 +14,6 @@ native库是一个jar包，您将其解压后能见到其中的dll文件
 若还是不行，请尝试重启，打开开发者模式在GITHUB Issues中将报告反馈给我们
 
 ## 开发者帮助
-***
 该启动异常（继承系统异常）中有两个扩展成员：
 `public Native LostNative { get; private set; }
 public string LostPath { get; private set; }`
