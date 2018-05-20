@@ -7,8 +7,8 @@
 
 ## API文档
 
-* [启动异常帮助](https://github.com/onevcat/Kingfisher/wiki/Kingfisher-3.0-Migration-Guide)
-    *[NativeNotFound异常](https://github.com/Nsiso/NsisoLauncher/wiki/%E5%90%AF%E5%8A%A8%E5%BC%82%E5%B8%B8-:-NativeNotFoundException)
+* [启动异常帮助]
+    * [NativeNotFound异常](https://github.com/Nsiso/NsisoLauncher/wiki/%E5%90%AF%E5%8A%A8%E5%BC%82%E5%B8%B8-:-NativeNotFoundException)
 * [2.0 Migration Guide](https://github.com/onevcat/Kingfisher/wiki/Kingfisher-2.0-Migration-Guide)
 
 ## Communication
