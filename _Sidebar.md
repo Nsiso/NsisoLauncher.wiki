@@ -1,23 +1,17 @@
-## Getting Started
+## 入门(未写完)
 
-* [Getting Started with Kingfisher](https://github.com/onevcat/Kingfisher/wiki/Getting-Started-with-Kingfisher)
-    * [Install Kingfisher](https://github.com/onevcat/Kingfisher/wiki/Installation-Guide)
-    * [Cheat Sheet](https://github.com/onevcat/Kingfisher/wiki/Cheat-Sheet)
-* [API Reference](http://onevcat.github.io/Kingfisher/)
+* [启动器官网](http://nsiso.com)
 
 ## API文档
 
 * [启动异常帮助]
     * [NativeNotFound异常](https://github.com/Nsiso/NsisoLauncher/wiki/%E5%90%AF%E5%8A%A8%E5%BC%82%E5%B8%B8-:-NativeNotFoundException)
-* [2.0 Migration Guide](https://github.com/onevcat/Kingfisher/wiki/Kingfisher-2.0-Migration-Guide)
 
-## Communication
+## 联系我们
 
-* [FAQ](https://github.com/onevcat/Kingfisher/wiki/FAQ)
-* [Ask a question](http://stackoverflow.com/search?q=kingfisher)
-* [Submit an issue](https://github.com/onevcat/Kingfisher/issues/new)
-* [Open a pull request](https://github.com/onevcat/Kingfisher/compare)
+* [一般疑问及回答](https://github.com/Nsiso/NsisoLauncher/wiki/FAQ)
+* [反馈问题](https://github.com/Nsiso/NsisoLauncher/issues/new)
 
-## Information
+## 更多信息
 
-* [Change Log](https://github.com/onevcat/Kingfisher/blob/master/CHANGELOG.md)
+* [更新日志](https://github.com/Nsiso/NsisoLauncher/blob/master/CHANGELOG.md)
