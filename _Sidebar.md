@@ -9,9 +9,8 @@
 
 ## 联系我们
 
-* [一般疑问及回答](https://github.com/Nsiso/NsisoLauncher/wiki/FAQ)
 * [反馈问题](https://github.com/Nsiso/NsisoLauncher/issues/new)
 
 ## 更多信息
 
-* [更新日志](https://github.com/Nsiso/NsisoLauncher/blob/master/CHANGELOG.md)
+* [更新日志](https://github.com/Nsiso/NsisoLauncher/commits/master)
