@@ -1,6 +1,6 @@
 ## 入门(未写完)
 
-* [启动器官网](http://nsiso.com)
+* [启动器自定义教程](https://github.com/Nsiso/NsisoLauncher/wiki/%E5%90%AF%E5%8A%A8%E5%99%A8%E8%87%AA%E5%AE%9A%E4%B9%89%E6%95%99%E7%A8%8B)
 
 ## API文档
 
